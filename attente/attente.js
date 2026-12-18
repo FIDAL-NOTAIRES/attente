@@ -551,6 +551,23 @@
 #att-voile .att-compteur{flex:0 0 100%;max-width:none;width:100%;box-sizing:border-box}
 #att-voile .att-poste{width:calc(var(--att-L) * var(--att-z,1));max-width:94vw;box-sizing:border-box}
 
+/* ======================= v5.2 — 23/11/2026 =======================
+   Retouches de JFD après la mise à la même largeur :
+   • bande RADIO plus haute (échelle 36 → 56 px, noms de stations plus gros) ;
+   • fil d'ACTUALITÉ réduit : il ne court plus d'un bord à l'autre de la
+     fenêtre, il prend la largeur commune, comme le reste ;
+   • carte des CLASSEMENTS un peu moins large (part 1,3 → 1,1). */
+#att-voile .att-poste{padding:9px 16px 10px}
+#att-voile .att-echelle{height:56px}
+#att-voile .att-grad{top:7px;height:10px}
+#att-voile .att-crans{bottom:8px;height:30px}
+#att-voile .att-cran{font-size:13.5px}
+#att-voile .att-poste-pied{font-size:12px;margin-top:7px}
+#att-voile .att-depeche{width:calc(var(--att-L) * var(--att-z,1));max-width:94vw;margin-top:8px;border-radius:6px}
+/* le texte part du bord droit de la bande, plus de celui de la fenêtre */
+#att-voile .att-depeche-int{padding-left:100%}
+#att-voile .att-panneau{flex:1.1 1 0}
+
 @media (max-height:860px){
   #att-voile .att-haut{padding:8px 20px 0;gap:3px}
   #att-voile .att-titre{font-size:21px}
@@ -1431,5 +1448,5 @@
 
   window.addEventListener("resize", () => { if (E.on) { poserAiguille(E.ratio); ajuster();  } });
 
-  window.ATTENTE = { demarrer, progression, terminer, echec, version: "5.1" };
+  window.ATTENTE = { demarrer, progression, terminer, echec, version: "5.2" };
 })();
